@@ -22,9 +22,6 @@ export default function Page() {
     try {
       setLoading(true);
       const candidates = await adminApi.get("/users");
-
-      console.log("candidates: ", candidates.data.data);
-
       setData(candidates.data.data);
     } catch (error) {
       console.error("Error fetching candidates:", error);
@@ -167,13 +164,6 @@ export default function Page() {
                           >
                             View
                           </button>
-
-                          {/*//////////////////////////////////// ()=>alert(elem?.userDetails?._id) */}
-                          <button onClick={() => route.push(`/admin/candidates/${elem?.userDetails?._id}`)}
-                            className="px-3 py-1 rounded-md text-sm bg-green-500 text-white hover:bg-green-600">
-                            Edit
-                          </button>
-                          {/*////////////////////////////////////  */}
                           { }
                           <button
                             onClick={() => {
