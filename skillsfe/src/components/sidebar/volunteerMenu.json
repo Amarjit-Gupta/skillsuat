@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Dashboard",
+    "icon": "/icons/sidebar/icon-home.svg",
+    "path": "/volunteer/dashboard"
+  },
+  {
+    "title": "Payments",
+    "icon": "/icons/sidebar/icon-graph.svg",
+    "path": "/volunteer/payments"
+  }
+]

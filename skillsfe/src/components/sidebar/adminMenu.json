@@ -1,0 +1,42 @@
+[
+    {
+        "title":"Dashboard",
+        "icon":"/icons/sidebar/icon-home.svg",
+        "path": "/admin/dashboard"
+    },
+    {
+        "title":"Volunteers",
+        "icon":"/icons/sidebar/icon-users.svg",
+        "path": "/admin/volunteers"
+    },
+    {
+        "title":"Candidates",
+        "icon":"/icons/sidebar/icon-users.svg",
+        "path": "/admin/candidates"
+    },
+    {
+        "title":"Job Roles",
+        "icon":"/icons/sidebar/icon-job.svg",
+        "path": "/admin/job-roles"
+    },
+    {
+        "title":"Courses",
+        "icon":"/icons/sidebar/courses-icon.svg",
+        "path": "/admin/courses"
+    },
+    {
+        "title":"LetterHeads",
+        "icon":"/icons/sidebar/courses-icon.svg",
+        "path": "/admin/letter-heads"
+    },
+     {
+        "title":"Donations",
+        "icon":"/icons/sidebar/courses-icon.svg",
+        "path": "/admin/donations"
+    },
+    {
+        "title":"Payments",
+        "icon":"/icons/sidebar/icon-graph.svg",
+        "path": "/admin/payments"
+    }
+]

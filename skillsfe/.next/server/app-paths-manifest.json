@@ -1,0 +1,5 @@
+{
+  "/(auth)/(user)/login/page": "app/(auth)/(user)/login/page.js",
+  "/(auth)/admin/login/page": "app/(auth)/admin/login/page.js",
+  "/(dashboard)/admin/dashboard/page": "app/(dashboard)/admin/dashboard/page.js"
+}
